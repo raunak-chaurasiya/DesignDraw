@@ -21,7 +21,6 @@ import ClipboardPasteHandler from './components/handlers/ClipboardPasteHandler';
 
 import { useCanvasStore } from './store/useCanvasStore';
 import { useCollabStore } from './store/useCollabStore';
-import { Analytics } from '@vercel/analytics/react';
 
 export default function App() {
   const fileInputRef = useRef(null);
@@ -294,9 +293,6 @@ export default function App() {
 
       {/* Floating Animated Toast Notifications */}
       <Toast />
-
-      {/* Vercel Web Analytics */}
-      <Analytics />
     </div>
   );
 }
