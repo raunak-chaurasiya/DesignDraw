@@ -53,12 +53,10 @@ export default function ExportModal({
       });
 
       if (previewCanvasRef.current) {
-        const container = previewCanvasRef.current;
-        container.innerHTML = '';
-        canvas.className = `max-w-full max-h-[260px] object-contain rounded-lg border shadow-md ${
+        canvas.className = `max-w-full max-h-[260px] object-contain rounded-lg border shadow-sm ${
           isDarkMode ? 'border-white/10' : 'border-neutral-200'
         }`;
-        container.appendChild(canvas);
+        previewCanvasRef.current.replaceChildren(canvas);
       }
     });
 
@@ -145,10 +143,10 @@ export default function ExportModal({
         role="dialog"
         aria-modal="true"
         aria-labelledby="export-modal-title"
-        className={`w-full max-w-lg max-h-[92vh] overflow-y-auto overscroll-contain rounded-2xl border p-5 sm:p-6 shadow-xl transition-colors ${
+        className={`w-full max-w-lg max-h-[92vh] overflow-y-auto overscroll-contain rounded-2xl border p-5 sm:p-6 shadow-md transition-colors ${
           isDarkMode
-            ? 'bg-[#18181c] border-white/10 text-neutral-100 shadow-black/60'
-            : 'bg-white border-neutral-200 text-neutral-900 shadow-neutral-300/40'
+            ? 'bg-surface-dark border-white/10 text-neutral-100'
+            : 'bg-white border-neutral-200 text-neutral-900'
         }`}
         style={{ scrollbarWidth: 'thin' }}
       >
@@ -161,7 +159,7 @@ export default function ExportModal({
           <button
             onClick={onClose}
             aria-label="Close export dialog"
-            className={`p-1.5 rounded-lg transition-colors cursor-pointer focus-visible:ring-2 focus-visible:ring-[#6965db] focus-visible:outline-none ${
+            className={`p-1.5 rounded-lg transition-colors cursor-pointer focus-visible:ring-2 focus-visible:ring-accent focus-visible:outline-none ${
               isDarkMode ? 'hover:bg-white/10 text-neutral-400 hover:text-white' : 'hover:bg-neutral-100 text-neutral-600 hover:text-neutral-900'
             }`}
           >
@@ -223,7 +221,7 @@ export default function ExportModal({
               type="text"
               value={filename}
               onChange={(e) => setFilename(e.target.value)}
-              className={`w-full px-3 py-2 rounded-lg border text-xs outline-none focus-visible:ring-2 focus-visible:ring-[#6965db] ${
+              className={`w-full px-3 py-2 rounded-lg border text-xs outline-none focus-visible:ring-2 focus-visible:ring-accent ${
                 isDarkMode
                   ? 'bg-white/[0.04] border-white/10 text-white focus:border-white/30'
                   : 'bg-neutral-50 border-neutral-200 text-neutral-900 focus:border-neutral-400'

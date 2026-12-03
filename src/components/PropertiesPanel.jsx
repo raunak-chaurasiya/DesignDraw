@@ -86,10 +86,10 @@ export default function PropertiesPanel({
       />
       <aside
         aria-label="Element Properties"
-        className={`fixed top-16 left-3 sm:left-4 z-30 w-[calc(100vw-1.5rem)] sm:w-68 max-w-xs sm:max-w-none max-h-[calc(100vh-8.5rem)] sm:max-h-[calc(100vh-5.5rem)] overflow-y-auto overscroll-contain rounded-2xl border p-3.5 sm:p-4 shadow-xl backdrop-blur-md transition-colors ${
+        className={`fixed top-16 left-3 sm:left-4 z-30 w-[calc(100vw-1.5rem)] sm:w-68 max-w-xs sm:max-w-none max-h-[calc(100vh-8.5rem)] sm:max-h-[calc(100vh-5.5rem)] overflow-y-auto overscroll-contain rounded-2xl border p-3.5 sm:p-4 shadow-sm backdrop-blur-md transition-colors ${
           isDarkMode
-            ? 'bg-[#18181c]/95 border-white/10 text-neutral-200 shadow-black/40'
-            : 'bg-white/95 border-neutral-200/80 text-neutral-800 shadow-xl shadow-black/5'
+            ? 'bg-surface-dark/95 border-white/10 text-neutral-200'
+            : 'bg-white/95 border-neutral-200/80 text-neutral-800'
         }`}
         style={{ scrollbarWidth: 'thin' }}
       >
@@ -98,7 +98,7 @@ export default function PropertiesPanel({
         isDarkMode ? 'border-white/10' : 'border-neutral-200/80'
       }`}>
         <div className="flex items-center gap-1.5 min-w-0 pr-1">
-          <span className="h-1.5 w-1.5 rounded-full bg-[#6965db] shrink-0" />
+          <span className="h-1.5 w-1.5 rounded-full bg-accent shrink-0" />
           <span className="text-xs font-medium tracking-tight truncate">
             {selectionTitle}
           </span>
@@ -111,7 +111,7 @@ export default function PropertiesPanel({
                 onClick={onDuplicate}
                 title="Duplicate (Ctrl+D)"
                 aria-label="Duplicate selected element (Ctrl + D)"
-                className={`p-1.5 rounded-lg transition-colors cursor-pointer focus-visible:ring-2 focus-visible:ring-[#6965db] focus-visible:outline-none ${
+                className={`p-1.5 rounded-lg transition-colors cursor-pointer focus-visible:ring-2 focus-visible:ring-accent focus-visible:outline-none ${
                   isDarkMode ? 'hover:bg-white/10 text-neutral-400 hover:text-white' : 'hover:bg-neutral-100 text-neutral-500 hover:text-neutral-900'
                 }`}
               >
@@ -131,7 +131,7 @@ export default function PropertiesPanel({
             onClick={() => setIsOpen(false)}
             title="Close styles"
             aria-label="Close styling panel"
-            className={`p-1.5 rounded-lg transition-colors cursor-pointer focus-visible:ring-2 focus-visible:ring-[#6965db] focus-visible:outline-none ${
+            className={`p-1.5 rounded-lg transition-colors cursor-pointer focus-visible:ring-2 focus-visible:ring-accent focus-visible:outline-none ${
               isDarkMode ? 'hover:bg-white/10 text-neutral-400 hover:text-white' : 'hover:bg-neutral-100 text-neutral-500 hover:text-neutral-900'
             }`}
           >
@@ -451,7 +451,7 @@ export default function PropertiesPanel({
                 onClick={() => update('strokeColor', 'transparent')}
                 className={`h-6 rounded-md border relative transition-[box-shadow,opacity,border-color] duration-150 ease-out cursor-pointer ${
                   activeStyle.strokeColor === 'transparent'
-                    ? 'ring-2 ring-offset-2 ring-[#6965db]'
+                    ? 'ring-2 ring-offset-2 ring-accent'
                     : ''
                 } ${isDarkMode ? 'border-white/10' : 'border-neutral-200'}`}
                 title="No border"
@@ -470,7 +470,7 @@ export default function PropertiesPanel({
                   onClick={() => update('strokeColor', color)}
                   className={`h-6 rounded-md border transition-[box-shadow,opacity,border-color] duration-150 ease-out cursor-pointer relative ${
                     isSelected
-                      ? `ring-2 ring-offset-2 ring-[#6965db] ${isDarkMode ? 'ring-offset-[#18181c]' : 'ring-offset-white'}`
+                      ? `ring-2 ring-offset-2 ring-accent ${isDarkMode ? 'ring-offset-surface-dark' : 'ring-offset-white'}`
                       : 'hover:opacity-90'
                   }`}
                   style={{
@@ -528,7 +528,7 @@ export default function PropertiesPanel({
                     onClick={() => update('backgroundColor', color)}
                     className={`h-6 rounded-md border relative transition-[box-shadow,opacity,border-color] duration-150 ease-out cursor-pointer ${
                       isSelected
-                        ? `ring-2 ring-offset-2 ring-[#6965db] ${isDarkMode ? 'ring-offset-[#18181c]' : 'ring-offset-white'}`
+                        ? `ring-2 ring-offset-2 ring-accent ${isDarkMode ? 'ring-offset-surface-dark' : 'ring-offset-white'}`
                         : 'hover:opacity-90'
                     } ${isDarkMode ? 'border-white/10' : 'border-neutral-200'}`}
                     style={{
@@ -787,7 +787,7 @@ export default function PropertiesPanel({
                 onChange={(e) => update('fontFamily', e.target.value)}
                 className={`w-full py-1.5 px-2.5 rounded-lg border text-xs outline-none transition-colors cursor-pointer ${
                   isDarkMode
-                    ? 'bg-[#1e1e24] border-white/10 text-neutral-200 focus:border-white/20'
+                    ? 'bg-input-dark border-white/10 text-neutral-200 focus:border-white/20'
                     : 'bg-neutral-50 border-neutral-300 text-neutral-800 focus:border-neutral-400'
                 }`}
               >
@@ -814,7 +814,7 @@ export default function PropertiesPanel({
             max="100"
             value={activeStyle.opacity || 100}
             onChange={(e) => update('opacity', Number(e.target.value))}
-            className={`w-full accent-[#6965db] h-1.5 rounded-lg cursor-pointer ${
+            className={`w-full accent-accent h-1.5 rounded-lg cursor-pointer ${
               isDarkMode ? 'bg-neutral-700' : 'bg-neutral-200'
             }`}
           />

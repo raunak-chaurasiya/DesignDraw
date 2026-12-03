@@ -1,5 +1,5 @@
 # DesignDraw
-**A lightweight, zero-latency virtual whiteboard & diagramming web app with an authentic hand-drawn feel.**
+**A browser-based virtual whiteboard and diagramming app with hand-drawn rough.js shapes, local JSON export, and peer-to-peer collaboration.**
 
 
 [![Live Demo](https://img.shields.io/badge/Demo-design--draw.vercel.app-6965db?style=flat-square)](https://design-draw.vercel.app/)
@@ -20,28 +20,28 @@
 
 ---
 
-## 📌 Overview
+## Overview
 
 **DesignDraw** is an open-source virtual whiteboard inspired by Excalidraw, designed for quick sketching, system design diagrams, flowcharts, and collaborative brainstorms. Built with **React 19**, **Rough.js**, and **Tailwind CSS v4**, it combines tactile sketch aesthetics with modern productivity features like **P2P live collaboration**, **smart magnetic arrow snapping**, **auto-branching mind maps**, and **cloud board persistence**.
 
 ---
 
-## ✨ Features at a Glance
+## Features at a Glance
 
 | Feature | Description |
 |---|---|
-| ✏️ **Hand-Drawn Aesthetics** | Rough.js canvas with adjustable roughness (Architect, Artist, Cartoon) and organic fill patterns (hachure, cross-hatch, solid). |
-| 🧲 **Smart Shape Binding** | Magnetic connection points on all shapes with auto-following arrows that stay connected when shapes move. |
-| 🌐 **Real-Time Collaboration** | Serverless peer-to-peer room collaboration via WebRTC. Share a link or QR code to draw simultaneously with live remote cursors. |
-| ☁️ **Cloud & Local Storage** | Secure board persistence to the cloud with Clerk authentication, or export/import reusable `.json` scenes locally. |
-| 🧠 **Mind Mapping & Auto-Branch** | Keyboard-driven auto-branching: press `Tab` for connected child nodes and `Enter` for siblings without node overlap. |
-| 📊 **Hand-Drawn Tables** | Native sketch tables with dynamic row/column management and in-place keyboard cell editing. |
-| 🖼️ **High-Res Export & Clipboard** | Export pixel-perfect JPG or PNG images with automatic boundary cropping (1x, 2x Retina, 3x UHD), or copy straight to clipboard. |
-| 🌓 **Light & Dark Canvas** | Full dark and light theme support with smooth visual transitions and mobile-optimized responsive toolbars. |
+| **Hand-Drawn Aesthetics** | Rough.js canvas with adjustable roughness (Clean, Artist, Cartoon) and fill patterns (hachure, cross-hatch, solid). |
+| **Smart Shape Binding** | Magnetic connection points on shapes with arrows that follow when shapes move. |
+| **Real-Time Collaboration** | Peer-to-peer room collaboration via WebRTC (PeerJS). Share a link or QR code to draw together with live remote cursors. |
+| **Cloud & Local Storage** | Save boards locally via Clerk-authenticated browser storage or export/import reusable `.json` scenes. |
+| **Mind Mapping & Auto-Branch** | Keyboard-driven branching: press `Tab` for connected child nodes and `Enter` for siblings without overlap. |
+| **Hand-Drawn Tables** | Sketch tables with row/column management and in-place keyboard cell editing. |
+| **Export & Clipboard** | Export JPG or PNG images with boundary cropping (1x, 2x, 3x scale), or copy directly to the clipboard. |
+| **Light & Dark Canvas** | Dark and light theme support with responsive toolbars. |
 
 ---
 
-## 🎯 How to Use
+## How to Use
 
 ### 1. Drawing & Diagramming
 1. **Select a Tool**: Pick a shape from the toolbar (`V` for select, `R` for rectangle, `D` for diamond, `O` for ellipse, `A` for arrow, `P` for pencil).
@@ -64,7 +64,7 @@
 
 ---
 
-## ⌨️ Essential Hotkeys
+## Essential Hotkeys
 
 | Key | Action | Key | Action |
 |---|---|---|---|
@@ -79,7 +79,7 @@
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 - **Core**: [React 19](https://react.dev/), [Vite](https://vitejs.dev/)
 - **Canvas Rendering**: [Rough.js](https://roughjs.com/), HTML5 2D Canvas
@@ -91,7 +91,7 @@
 
 ---
 
-## 🚀 Getting Started
+## Getting Started
 
 ### Prerequisites
 - [Node.js](https://nodejs.org/) (v18 or higher)
@@ -125,12 +125,12 @@ npm run build
 
 ---
 
-## 📄 License
+## License
 
 Distributed under the [MIT License](LICENSE).
 
 <div align="center">
 
-Crafted with ❤️ by **[Raunak Chaurasiya](https://github.com/raunak-chaurasiya)**
+Built by **[Raunak Chaurasiya](https://github.com/raunak-chaurasiya)**
 
 </div>

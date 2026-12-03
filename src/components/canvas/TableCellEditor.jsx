@@ -68,7 +68,7 @@ function TableCellEditorInner({ editingCell }) {
           color: isDarkMode ? '#ffffff' : '#1e1e1e',
           backgroundColor: isDarkMode ? '#1e1e24' : '#ffffff',
         }}
-        className="w-full h-full px-2 border-2 border-[#6965db] rounded outline-none shadow-xl"
+        className="w-full h-full px-2 border-2 border-accent rounded outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2 shadow-sm"
       />
       <div className="absolute right-1 top-1/2 -translate-y-1/2 flex items-center gap-0.5">
         <button
@@ -83,7 +83,7 @@ function TableCellEditorInner({ editingCell }) {
         <button
           onClick={() => finishEditingCell(true, text)}
           title="Save"
-          className="p-0.5 bg-[#6965db] text-white rounded hover:bg-[#5b57d1]"
+          className="p-0.5 bg-accent text-white rounded hover:bg-accent/90"
         >
           <Check size={12} />
         </button>

@@ -82,7 +82,6 @@ export function updateConnectedArrows(elements, movedElement) {
     let updated = { ...el };
     let changed = false;
 
-    // Check if start is bound to the moved element
     if (el.startBinding && el.startBinding.elementId === movedElement.id) {
       const pos = getAnchorPosition(movedElement, el.startBinding.anchor);
       updated.x1 = pos.x;
@@ -90,7 +89,6 @@ export function updateConnectedArrows(elements, movedElement) {
       changed = true;
     }
 
-    // Check if end is bound to the moved element
     if (el.endBinding && el.endBinding.elementId === movedElement.id) {
       const pos = getAnchorPosition(movedElement, el.endBinding.anchor);
       updated.x2 = pos.x;

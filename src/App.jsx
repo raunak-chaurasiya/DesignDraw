@@ -144,7 +144,7 @@ export default function App() {
   return (
     <div
       className={`relative w-screen h-screen overflow-hidden select-none ${
-        isDarkMode ? 'bg-[#121212] text-white' : 'bg-[#f8f9fa] text-neutral-800'
+        isDarkMode ? 'bg-canvas-dark text-white' : 'bg-canvas-light text-neutral-800'
       }`}
     >
       {/* Background Event & Shortcut Handlers */}

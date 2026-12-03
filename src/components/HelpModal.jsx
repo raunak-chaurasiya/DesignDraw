@@ -41,10 +41,10 @@ export default function HelpModal({ isOpen, onClose, isDarkMode = true }) {
         role="dialog"
         aria-modal="true"
         aria-labelledby="help-modal-title"
-        className={`w-full max-w-md max-h-[92vh] flex flex-col rounded-2xl border p-5 shadow-xl transition-colors ${
+        className={`w-full max-w-md max-h-[92vh] flex flex-col rounded-2xl border p-5 shadow-md transition-colors ${
           isDarkMode
-            ? 'bg-[#18181c] border-white/10 text-neutral-100 shadow-black/60'
-            : 'bg-white border-neutral-200 text-neutral-900 shadow-neutral-300/40'
+            ? 'bg-surface-dark border-white/10 text-neutral-100'
+            : 'bg-white border-neutral-200 text-neutral-900'
         }`}
       >
         <div className={`flex items-center justify-between pb-3 border-b mb-3 ${
@@ -57,7 +57,7 @@ export default function HelpModal({ isOpen, onClose, isDarkMode = true }) {
           <button
             onClick={onClose}
             aria-label="Close keyboard shortcuts"
-            className={`p-1.5 rounded-lg transition-colors cursor-pointer focus-visible:ring-2 focus-visible:ring-[#6965db] focus-visible:outline-none ${
+            className={`p-1.5 rounded-lg transition-colors cursor-pointer focus-visible:ring-2 focus-visible:ring-accent focus-visible:outline-none ${
               isDarkMode ? 'text-neutral-400 hover:text-white hover:bg-white/10' : 'text-neutral-500 hover:text-neutral-900 hover:bg-neutral-100'
             }`}
           >

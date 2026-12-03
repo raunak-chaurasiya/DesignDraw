@@ -54,10 +54,10 @@ export default function Toolbar({
   return (
     <div className="fixed bottom-3 sm:bottom-auto sm:top-4 left-1/2 -translate-x-1/2 z-40 select-none max-w-[calc(100vw-1.5rem)] sm:max-w-none pb-[env(safe-area-inset-bottom,0px)]">
       <div
-        className={`flex items-center gap-0.5 sm:gap-1 px-1.5 py-1 sm:p-1.5 rounded-2xl border shadow-xl backdrop-blur-md transition-colors overflow-x-auto touch-pan-x ${
+        className={`flex items-center gap-0.5 sm:gap-1 px-1.5 py-1 sm:p-1.5 rounded-2xl border shadow-sm backdrop-blur-md transition-colors overflow-x-auto touch-pan-x ${
           isDarkMode
-            ? 'bg-[#18181c]/95 border-white/10 text-neutral-300 shadow-black/40'
-            : 'bg-white/95 border-neutral-200 text-neutral-700 shadow-neutral-300/50'
+            ? 'bg-surface-dark/95 border-white/10 text-neutral-300'
+            : 'bg-white/95 border-neutral-200 text-neutral-700'
         }`}
         style={{ scrollbarWidth: 'none', WebkitOverflowScrolling: 'touch' }}
       >
@@ -67,7 +67,7 @@ export default function Toolbar({
           title={isLocked ? 'Keep selected tool active' : 'Switch to select after drawing'}
           aria-label={isLocked ? 'Unlock tool (switch to selection after drawing)' : 'Lock tool (keep active)'}
           aria-pressed={isLocked}
-          className={`relative p-2 rounded-xl transition-[color,background-color,border-color,transform] duration-150 ease-out flex items-center justify-center shrink-0 cursor-pointer focus-visible:ring-2 focus-visible:ring-[#6965db] focus-visible:outline-none motion-safe:active:scale-[0.96] ${
+          className={`relative p-2 rounded-xl transition-[color,background-color,border-color,transform] duration-150 ease-out flex items-center justify-center shrink-0 cursor-pointer focus-visible:ring-2 focus-visible:ring-accent focus-visible:outline-none motion-safe:active:scale-[0.96] ${
             isLocked
               ? isDarkMode ? 'bg-white/15 text-white' : 'bg-neutral-900 text-white'
               : isDarkMode
@@ -102,7 +102,7 @@ export default function Toolbar({
               title={`${item.label} (${item.shortcut})`}
               aria-label={`${item.label} (${item.shortcut})`}
               aria-pressed={isActive}
-              className={`relative p-2 rounded-xl transition-[color,background-color,border-color,transform] duration-150 ease-out group flex items-center justify-center shrink-0 cursor-pointer focus-visible:ring-2 focus-visible:ring-[#6965db] focus-visible:outline-none motion-safe:active:scale-[0.96] ${
+              className={`relative p-2 rounded-xl transition-[color,background-color,border-color,transform] duration-150 ease-out group flex items-center justify-center shrink-0 cursor-pointer focus-visible:ring-2 focus-visible:ring-accent focus-visible:outline-none motion-safe:active:scale-[0.96] ${
                 isActive
                   ? isDarkMode
                     ? 'bg-white/15 text-white'
@@ -143,7 +143,7 @@ export default function Toolbar({
               title={isPropertiesOpen ? 'Hide styles' : 'Show styles & colors'}
               aria-label={isPropertiesOpen ? 'Hide styling panel' : 'Show styling panel'}
               aria-expanded={isPropertiesOpen}
-              className={`relative p-2 rounded-xl transition-[color,background-color,border-color,transform] duration-150 ease-out flex items-center justify-center shrink-0 cursor-pointer focus-visible:ring-2 focus-visible:ring-[#6965db] focus-visible:outline-none motion-safe:active:scale-[0.96] ${
+              className={`relative p-2 rounded-xl transition-[color,background-color,border-color,transform] duration-150 ease-out flex items-center justify-center shrink-0 cursor-pointer focus-visible:ring-2 focus-visible:ring-accent focus-visible:outline-none motion-safe:active:scale-[0.96] ${
                 isPropertiesOpen
                   ? isDarkMode ? 'bg-white/15 text-white' : 'bg-neutral-900 text-white'
                   : isDarkMode
@@ -168,7 +168,7 @@ export default function Toolbar({
               onClick={onOpenCollab}
               title={isCollabActive ? `Live Session (${connectedPeerCount + 1} users)` : 'Live Collaboration'}
               aria-label={isCollabActive ? `Live session (${connectedPeerCount + 1} users)` : 'Live collaboration'}
-              className={`relative px-2.5 py-1.5 rounded-xl transition-[color,background-color,border-color,transform] duration-150 ease-out flex items-center gap-1.5 shrink-0 text-xs font-normal cursor-pointer focus-visible:ring-2 focus-visible:ring-[#6965db] focus-visible:outline-none motion-safe:active:scale-[0.96] ${
+              className={`relative px-2.5 py-1.5 rounded-xl transition-[color,background-color,border-color,transform] duration-150 ease-out flex items-center gap-1.5 shrink-0 text-xs font-normal cursor-pointer focus-visible:ring-2 focus-visible:ring-accent focus-visible:outline-none motion-safe:active:scale-[0.96] ${
                 isCollabActive
                   ? 'bg-emerald-500/10 text-emerald-400 border border-emerald-500/20'
                   : isDarkMode

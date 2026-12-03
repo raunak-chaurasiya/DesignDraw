@@ -338,7 +338,6 @@ export function getResizeHandles(element) {
   ];
 }
 
-// Check if a point hits any resize handle
 export function getHitResizeHandle(px, py, element, zoom = 1) {
   const handles = getResizeHandles(element);
   const threshold = 8 / zoom;

@@ -81,10 +81,10 @@ export default function MenuModal({
           title={isOpen ? 'Close menu' : 'Open menu'}
           aria-label={isOpen ? 'Close menu' : 'Open menu'}
           aria-expanded={isOpen}
-          className={`p-2 rounded-xl border shadow-lg backdrop-blur-md transition-[color,background-color,border-color,transform] duration-150 ease-out flex items-center justify-center cursor-pointer focus-visible:ring-2 focus-visible:ring-[#6965db] focus-visible:outline-none motion-safe:active:scale-[0.96] ${
+          className={`p-2 rounded-xl border shadow-sm backdrop-blur-md transition-[color,background-color,border-color,transform] duration-150 ease-out flex items-center justify-center cursor-pointer focus-visible:ring-2 focus-visible:ring-accent focus-visible:outline-none motion-safe:active:scale-[0.96] ${
             isDarkMode
-              ? 'bg-[#18181c]/95 border-white/10 text-neutral-300 hover:text-white hover:bg-white/5'
-              : 'bg-white/95 border-neutral-200 text-neutral-700 hover:text-neutral-900 hover:bg-neutral-100 shadow-neutral-200/50'
+              ? 'bg-surface-dark/95 border-white/10 text-neutral-300 hover:text-white hover:bg-white/5'
+              : 'bg-white/95 border-neutral-200 text-neutral-700 hover:text-neutral-900 hover:bg-neutral-100'
           }`}
         >
           {isOpen ? <X size={18} strokeWidth={1.5} /> : <Menu size={18} strokeWidth={1.5} />}
@@ -102,10 +102,10 @@ export default function MenuModal({
             role="dialog"
             aria-modal="true"
             aria-label="Main menu"
-            className={`fixed top-14 sm:top-16 left-3 sm:left-4 z-50 w-72 rounded-2xl border p-3 shadow-xl backdrop-blur-md transition-colors ${
+            className={`fixed top-14 sm:top-16 left-3 sm:left-4 z-50 w-72 rounded-2xl border p-3 shadow-md backdrop-blur-md transition-colors ${
               isDarkMode
-                ? 'bg-[#18181c] border-white/10 text-neutral-200 shadow-black/60'
-                : 'bg-white border-neutral-200 text-neutral-800 shadow-neutral-300/40'
+                ? 'bg-surface-dark border-white/10 text-neutral-200'
+                : 'bg-white border-neutral-200 text-neutral-800'
             }`}
           >
             {/* Header */}

@@ -84,14 +84,14 @@ function InlineTextEditorInner({ editingText }) {
           minWidth: editingText.type === 'sticky' ? '180px' : '160px',
           minHeight: editingText.type === 'sticky' ? '140px' : '48px',
         }}
-        className="p-2.5 border-2 border-[#6965db] rounded-xl outline-none resize-both shadow-2xl backdrop-blur-md leading-relaxed"
+        className="p-2.5 border-2 border-accent rounded-xl outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2 resize-both shadow-sm backdrop-blur-md leading-relaxed"
       />
 
       {/* Quick Action buttons below text input */}
-      <div className={`flex items-center justify-between gap-3 px-2.5 py-1 rounded-lg border shadow-lg text-[11px] ${
+      <div className={`flex items-center justify-between gap-3 px-2.5 py-1 rounded-lg border shadow-sm text-[11px] ${
         isDarkMode
-          ? 'bg-[#18181c]/95 border-white/10 text-neutral-300'
-          : 'bg-white/95 border-neutral-200 text-neutral-700 shadow-neutral-200/50'
+          ? 'bg-surface-dark/95 border-white/10 text-neutral-300'
+          : 'bg-white/95 border-neutral-200 text-neutral-700'
       }`}>
         <span className={isDarkMode ? 'text-neutral-400' : 'text-neutral-500'}>
           {editingText.type === 'sticky'
@@ -113,7 +113,7 @@ function InlineTextEditorInner({ editingText }) {
           <button
             onClick={() => finishEditingText(text)}
             title="Done (Enter)"
-            className="p-1 bg-[#6965db] text-white rounded hover:bg-[#5b57d1] flex items-center gap-1 font-semibold px-2"
+            className="p-1 bg-accent text-white rounded hover:bg-accent/90 flex items-center gap-1 font-semibold px-2"
           >
             <Check size={13} /> Done
           </button>

@@ -28,10 +28,10 @@ export default function IntroCard({
   return (
     <div className="fixed inset-0 z-20 flex items-center justify-center p-4 pointer-events-none select-none">
       <div
-        className={`pointer-events-auto max-w-sm w-full rounded-2xl border p-6 text-center shadow-lg transition-colors ${
+        className={`pointer-events-auto max-w-sm w-full rounded-2xl border p-6 text-center shadow-sm transition-colors ${
           isDarkMode
-            ? 'bg-[#18181c] border-white/10 text-neutral-100 shadow-black/50'
-            : 'bg-white border-neutral-200 text-neutral-900 shadow-neutral-200/50'
+            ? 'bg-surface-dark border-white/10 text-neutral-100'
+            : 'bg-white border-neutral-200 text-neutral-900'
         }`}
       >
         {/* Context Tag */}

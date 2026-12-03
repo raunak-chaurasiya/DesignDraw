@@ -45,10 +45,10 @@ export default function CloudBoardsModal() {
         role="dialog"
         aria-modal="true"
         aria-labelledby="cloud-boards-title"
-        className={`relative w-full max-w-md rounded-2xl border shadow-xl p-5 z-10 transition-colors ${
+        className={`relative w-full max-w-md rounded-2xl border shadow-md p-5 z-10 transition-colors ${
           isDarkMode
-            ? 'bg-[#18181c] border-white/10 text-neutral-100 shadow-black/60'
-            : 'bg-white border-neutral-200 text-neutral-900 shadow-neutral-300/40'
+            ? 'bg-surface-dark border-white/10 text-neutral-100'
+            : 'bg-white border-neutral-200 text-neutral-900'
         }`}
       >
         {/* Header */}
@@ -65,7 +65,7 @@ export default function CloudBoardsModal() {
           <button
             onClick={() => setIsBoardsListOpen(false)}
             aria-label="Close saved boards"
-            className={`p-1.5 rounded-lg transition-colors cursor-pointer focus-visible:ring-2 focus-visible:ring-[#6965db] focus-visible:outline-none ${
+            className={`p-1.5 rounded-lg transition-colors cursor-pointer focus-visible:ring-2 focus-visible:ring-accent focus-visible:outline-none ${
               isDarkMode ? 'text-neutral-400 hover:text-white hover:bg-white/10' : 'text-neutral-500 hover:text-neutral-900 hover:bg-neutral-100'
             }`}
           >
@@ -103,7 +103,7 @@ export default function CloudBoardsModal() {
             onChange={(e) => setNewBoardTitle(e.target.value)}
             placeholder="Board title"
             aria-label="Board title"
-            className={`flex-1 px-3 py-2 text-xs rounded-lg border outline-none transition-colors focus-visible:ring-2 focus-visible:ring-[#6965db] ${
+            className={`flex-1 px-3 py-2 text-xs rounded-lg border outline-none transition-colors focus-visible:ring-2 focus-visible:ring-accent ${
               isDarkMode
                 ? 'bg-white/[0.04] border-white/10 text-white placeholder-neutral-500 focus:border-white/30'
                 : 'bg-neutral-50 border-neutral-200 text-neutral-900 placeholder-neutral-400 focus:border-neutral-400'
@@ -111,7 +111,7 @@ export default function CloudBoardsModal() {
           />
           <button
             type="submit"
-            className={`flex items-center gap-1.5 px-3.5 py-2 text-xs font-normal rounded-lg transition-colors shrink-0 cursor-pointer focus-visible:ring-2 focus-visible:ring-[#6965db] focus-visible:outline-none motion-safe:active:scale-[0.96] ${
+            className={`flex items-center gap-1.5 px-3.5 py-2 text-xs font-normal rounded-lg transition-colors shrink-0 cursor-pointer focus-visible:ring-2 focus-visible:ring-accent focus-visible:outline-none motion-safe:active:scale-[0.96] ${
               isDarkMode
                 ? 'bg-neutral-100 text-neutral-900 hover:bg-white'
                 : 'bg-neutral-900 text-white hover:bg-neutral-800'

@@ -1,24 +1,41 @@
 @import "tailwindcss";
 
+@theme {
+  --font-sans: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+  --font-display: 'Patrick Hand', 'Architects Daughter', cursive, sans-serif;
+  --font-mono: 'Fira Code', monospace;
+
+  --color-canvas-dark: #121212;
+  --color-canvas-light: #f8f9fa;
+  --color-surface-dark: #18181c;
+  --color-input-dark: #1e1e24;
+  --color-ink-light: #f0f0f0;
+  --color-accent: #6965db;
+}
+
 @layer base {
   * {
     box-sizing: border-box;
   }
 
   body {
-    font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+    font-family: var(--font-sans);
     user-select: none;
     -webkit-user-select: none;
     -webkit-tap-highlight-color: transparent;
   }
+
+  h1, h2, h3 {
+    font-family: var(--font-display);
+  }
 }
 
 .font-hand {
-  font-family: 'Patrick Hand', 'Architects Daughter', cursive, sans-serif;
+  font-family: var(--font-display);
 }
 
 .font-code {
-  font-family: 'Fira Code', monospace;
+  font-family: var(--font-mono);
 }
 
 /* Custom stylish scrollbar */
